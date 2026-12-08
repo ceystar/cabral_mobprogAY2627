@@ -5,17 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c105f1ce-8015-421e-b9a5-05b7f1a15616" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/lib/constants.dart" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/lib/constants.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/lib/main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/caches/deviceStreaming.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/lib/screens/home_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/lib/screens/home_screen.dart" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/lib/screens/newsfeed_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/lib/screens/newsfeed_screen.dart" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/linux/flutter/generated_plugin_registrant.cc" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/linux/flutter/generated_plugin_registrant.cc" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/linux/flutter/generated_plugin_registrant.h" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/linux/flutter/generated_plugin_registrant.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/linux/flutter/generated_plugins.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/linux/flutter/generated_plugins.cmake" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/macos/Flutter/GeneratedPluginRegistrant.swift" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/macos/Flutter/GeneratedPluginRegistrant.swift" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/windows/flutter/generated_plugin_registrant.cc" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/windows/flutter/generated_plugin_registrant.cc" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/windows/flutter/generated_plugin_registrant.h" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/windows/flutter/generated_plugin_registrant.h" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/windows/flutter/generated_plugins.cmake" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/windows/flutter/generated_plugins.cmake" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/lib/screens/notification_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/cabral_mobprogay2627/lib/screens/notification_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/lib/widgets/newsfeed_card.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/lib/widgets/notification.dart" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/cabral_mobprogay2627/lib/widgets/reaction_button.dart" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -48,7 +45,7 @@
     &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
     &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
     &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;lab__act1&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;lab__act2&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
     &quot;last_opened_file_path&quot;: &quot;C:/xampp/htdocs/cabral_mobprogAY2627&quot;,
     &quot;settings.editor.selected.configurable&quot;: &quot;AndroidSdkUpdater&quot;,
