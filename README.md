@@ -3,7 +3,10 @@
 # 2024-1007849
 
 # INF241
+   
+# Lab Activity 3: Discussion     
 
-# Lab Activity 2: Discussion
+I encountered several challenges po for this LAB 3, first was the renaming the files and need to update all the import stuff para matawag yung mga functionalities and pages, that got me overwhelmed since maraming papalitan. So I have to rename that as well. but overall my lab 3 went smoothly after that implementation
 
-# While doing the Lab 2, one of the small problem was the bottom navigation bar, after i add the new profile button (non functional), notifcation # button stopped responding to the user. RESOLVED BY(onTappedBar). and overall i did not encounter problems while doing the lab 2
+
+
